@@ -5,7 +5,7 @@ services:
       context: geth
       args:
         UPSTREAM_VERSION: v1.17.1-gc.3
-        STAKER_SCRIPTS_VERSION: v0.1.2
+        STAKER_SCRIPTS_VERSION: v0.1.3
         P2P_PORT: 35417
         DATA_DIR: /gnosis
     volumes:
