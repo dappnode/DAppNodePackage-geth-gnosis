@@ -7,7 +7,7 @@
   "upstream": [
     {
       "repo": "gnosischain/go-ethereum",
-      "version": "v1.17.1-gc.3",
+      "version": "v1.17.11-gc",
       "arg": "UPSTREAM_VERSION"
     },
     {
